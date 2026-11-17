@@ -1,5 +1,20 @@
 # frappe-ui
 
+## 1.3.0
+
+### Minor Changes
+
+- DesktopShell: new `navSide` prop (`'left' | 'right'`, default `'left'`). On
+  `'right'` the shell draws the navigation on the right and `SidebarRailItem`
+  opens its tooltip toward the content and moves its active bar to the outer
+  edge, and a collapsed `SidebarItem` opens its tooltip toward the content.
+  [#1355](https://github.com/frappe/frappe-ui/pull/1355)
+
+### Patch Changes
+
+- RTL: components lay out, point and position correctly on a `dir="rtl"` page.
+  [#1363](https://github.com/frappe/frappe-ui/pull/1363)
+
 ## 1.2.0
 
 ### Minor Changes
